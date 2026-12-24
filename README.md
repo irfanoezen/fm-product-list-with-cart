@@ -32,9 +32,9 @@ Users should be able to:
 - View the optimal layout for the interface depending on their device's screen size
 - See hover and focus states for all interactive elements on the page
 
-### Screenshot
+### Preview
 
-![](./screenshot.jpg)
+![](./preview.jpg)
 
 Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
 
@@ -80,8 +80,8 @@ To see how you can add code snippets, see below:
 ```
 ```js
 const proudOfThisFunc = () => {
-	console.log("🎉");
-};
+	console.log("🎉")
+}
 ```
 
 If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
@@ -124,4 +124,5 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
 
 **Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+
 # fm-product-list-with-cart
