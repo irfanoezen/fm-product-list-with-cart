@@ -1,4 +1,13 @@
-import dessertsData from "/data.json" with { type: "json" }
+//import { v4 as uuidv4 } from "uuid"
+import dessertsData from "./data.json" with { type: "json" }
+
+// *** Generate some uuid's for each desserts ***
+// const dessertsWithUUID = dessertsData.map((dessert) => ({
+// 	...dessert,
+// 	uuid: uuidv4(),
+// }))
+
+//console.log(dessertsWithUUID)
 
 renderHtml()
 
@@ -18,7 +27,7 @@ function getDessertsHtml() {
             <source media="(min-width: 768px)" srcset="${dessert.image.tablet}">
             <img class="card__img" src="${dessert.image.mobile}" alt="Three waffles on a plate with strawberries and powdered sugar on top.">
           </picture>
-          <button class="card__button" type="button">
+          <button id="addToCartBtn" class="card__button" type="button">
             <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" fill="none" viewBox="0 0 21 20">
               <title>Add to Cart icon</title>
               <g fill="#C73B0F" clip-path="url(#a)">
@@ -43,4 +52,25 @@ function getDessertsHtml() {
       `
 	})
 	return dessertsHtml
+}
+
+document.addEventListener("click", (event) => {
+	if (event.target.id === "addToCartBtn") {
+		handleAddToCartBtnClick(event)
+	}
+})
+
+function handleAddToCartBtnClick(event) {
+	event.target.style.backgroundColor = "#c73b0f"
+	event.target.innerHTML = `
+  <div class="button__inner">
+    <div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="10" height="2" fill="none" viewBox="0 0 10 2"><path fill="#fff" d="M0 .375h10v1.25H0V.375Z"/></svg>
+    </div>
+    <span id="">0</span>
+    <div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="none" viewBox="0 0 10 10"><path fill="#fff" d="M10 4.375H5.625V0h-1.25v4.375H0v1.25h4.375V10h1.25V5.625H10v-1.25Z"/></svg>
+    </div>
+  </div>
+  `
 }

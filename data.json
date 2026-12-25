@@ -8,7 +8,8 @@
 		},
 		"name": "Waffle with Berries",
 		"category": "Waffle",
-		"price": 6.5
+		"price": 6.5,
+		"uuid": "1a5a7c17-1857-4276-806d-5442c42cdef3"
 	},
 	{
 		"image": {
@@ -19,7 +20,8 @@
 		},
 		"name": "Vanilla Bean Crème Brûlée",
 		"category": "Crème Brûlée",
-		"price": 7.0
+		"price": 7.0,
+		"uuid": "65d486ed-e0bf-424d-9ad9-f0a6d8971740"
 	},
 	{
 		"image": {
@@ -30,7 +32,8 @@
 		},
 		"name": "Macaron Mix of Five",
 		"category": "Macaron",
-		"price": 8.0
+		"price": 8.0,
+		"uuid": "5fdf72f9-f795-4cee-a640-4712958c207b"
 	},
 	{
 		"image": {
@@ -41,7 +44,8 @@
 		},
 		"name": "Classic Tiramisu",
 		"category": "Tiramisu",
-		"price": 5.5
+		"price": 5.5,
+		"uuid": "c69951ea-1a96-4f98-b8d0-e8e52fdcc310"
 	},
 	{
 		"image": {
@@ -52,7 +56,8 @@
 		},
 		"name": "Pistachio Baklava",
 		"category": "Baklava",
-		"price": 4.0
+		"price": 4.0,
+		"uuid": "9b3dc61a-b664-42c0-8dfb-f59fda813369"
 	},
 	{
 		"image": {
@@ -63,7 +68,8 @@
 		},
 		"name": "Lemon Meringue Pie",
 		"category": "Pie",
-		"price": 5.0
+		"price": 5.0,
+		"uuid": "d241ffb8-2245-435c-996d-e9756429f229"
 	},
 	{
 		"image": {
@@ -74,7 +80,8 @@
 		},
 		"name": "Red Velvet Cake",
 		"category": "Cake",
-		"price": 4.5
+		"price": 4.5,
+		"uuid": "20990da5-f3c6-4b4b-9de7-c00ce8ddc09f"
 	},
 	{
 		"image": {
@@ -85,7 +92,8 @@
 		},
 		"name": "Salted Caramel Brownie",
 		"category": "Brownie",
-		"price": 4.5
+		"price": 4.5,
+		"uuid": "87060549-cf4a-40e7-9104-26d74fc4b4cf"
 	},
 	{
 		"image": {
@@ -96,6 +104,7 @@
 		},
 		"name": "Vanilla Panna Cotta",
 		"category": "Panna Cotta",
-		"price": 6.5
+		"price": 6.5,
+		"uuid": "48eb47ad-535a-4c5b-b4a3-e7efaf2ccd76"
 	}
 ]

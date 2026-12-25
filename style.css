@@ -118,6 +118,8 @@ a {
 }
 
 .card__button {
+	width: 160px;
+	height: 44px;
 	min-width: max-content;
 	position: absolute;
 	display: flex;
@@ -135,6 +137,42 @@ a {
 	color: var(--clr-rose-900);
 	font-size: 14px;
 	font-weight: 600;
+}
+
+.card__button:hover,
+.card__button:focus {
+	color: var(--clr-red);
+	cursor: pointer;
+}
+
+.button__inner {
+	font-size: 16px;
+	font-weight: 600;
+	color: #fff;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.button__inner div {
+	width: 20px;
+	height: 20px;
+	display: grid;
+	place-content: center;
+	border: solid 1px #fff;
+	border-radius: 50%;
+	background-color: var(--clr-red);
+	color: var(--clr-red);
+}
+
+.button__inner div:hover {
+	background-color: #fff;
+}
+
+.button__inner div:hover svg path,
+.button__inner div:focus svg path {
+	fill: var(--clr-red);
 }
 
 .card__bottom {
